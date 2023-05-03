@@ -8,4 +8,9 @@ Welcome to the fritzing-components wiki!
 ## Vibrating motor
 ![Vibrating-motor](https://github.com/khvalera/fritzing-components/blob/main/Vibrating-motor.png)
 
-[Download](https://github.com/khvalera/fritzing-components/blob/main/Vibrating%20motor.fzpz)
+[Download](https://github.com/khvalera/fritzing-components/blob/main/Vibrating-motor.fzpz)
+
+## PIR SR602
+![PIR-SR602](https://github.com/khvalera/fritzing-components/blob/main/PIR-SR602.png?raw=true)
+
+[Download](https://github.com/khvalera/fritzing-components/blob/main/PIR-SR602.fzpz)
